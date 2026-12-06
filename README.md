@@ -8,14 +8,15 @@
 
 ## Download
 
-- **Android APK (v1.0.0, Updated Dec 6, 2026 — Signed Release):** [Download `app-release.apk`](https://anshulpj12.github.io/app-release.apk)
+- **Android APK (v1.0.0, Updated Dec 6, 2026 — Signed Release):** [Download `app-release.apk`](https://anshulpj12.github.io/app-release.apk) (5.4 MB)
+- **Windows PC App (v1.0.0, Updated Dec 6, 2026 — Standalone Win-x64):** [Download `MageFimo-Windows-x64.zip`](https://anshulpj12.github.io/MageFimo-Windows-x64.zip) (81.6 MB — extract and run `MageFimo.exe`, no extra runtime or ads)
 - **Website:** https://anshulpj12.github.io/
 
-*(Android 8.0+ / recommended Android 11–15. Allow "Install unknown apps" when installing directly from your browser.)*
+*(Android 8.0+ / recommended Android 11–15. Allow "Install unknown apps" when installing directly from your browser. Windows 10/11 64-bit supported for PC companion & local sorting.)*
 
 ---
 
-## What's New (Latest Update)
+## What's New (Latest Update — Android & Windows PC)
 
 - **New — One-Tap Stop Scan & Foreground Control:** Stop an active manual scan anytime right from the Dashboard. Manual scans stay active only while inside the app and stop automatically if you press Back or switch away.
 - **New — Daily Free +5 Points Bonus (24h Refresh):** Claim **+5 free background sorting points (+8 hours)** directly inside the app once every 24 hours, with a live refresh countdown.

@@ -200,11 +200,16 @@
           <div class="release-notes-head">
             <div class="release-notes-meta">
               <span class="stamp-pill stamp-emerald">Updated Build &bull; v1.0.0</span>
-              <span class="release-date-pill">Android 8.0+ &bull; 5.4 MB Signed APK</span>
+              <span class="release-date-pill">Android 8.0+ (5.4 MB APK) &bull; Windows 10/11 PC (81.6 MB ZIP)</span>
             </div>
-            <a class="btn btn-secondary btn-compact" href="app-release.apk" download>
-              <span>Get Updated APK</span>
-            </a>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <a class="btn btn-secondary btn-compact" href="app-release.apk" download>
+                <span>Get Android APK</span>
+              </a>
+              <a class="btn btn-secondary btn-compact" href="MageFimo-Windows-x64.zip" download>
+                <span>Get Windows PC App</span>
+              </a>
+            </div>
           </div>
 
           <div class="release-notes-grid">
@@ -444,10 +449,10 @@
         <div class="archival-card has-tab release-panel" data-tab="OFFICIAL DIRECT RELEASE" data-reveal>
           <div>
             <p class="section-index">05 &mdash; Download &amp; Setup</p>
-            <h2 class="section-title">Get MageFimo for Android</h2>
+            <h2 class="section-title">Get MageFimo for Android &amp; Windows PC</h2>
             <p class="section-sub" style="margin-top: 8px;">
-              Signed release build <code>app-release.apk</code> &middot; <span class="mono">v1.0.0 (Updated Dec 6, 2026) &middot; 5.4 MB
-                &middot; Android 8.0+</span> (recommended Android 11&ndash;15).
+              Android APK <code>app-release.apk</code> &middot; <span class="mono">5.4 MB &middot; Android 8.0+</span><br />
+              Windows PC Companion <code>MageFimo-Windows-x64.zip</code> &middot; <span class="mono">81.6 MB &middot; Standalone Windows 10/11 (64-bit)</span>
             </p>
           </div>
 
@@ -458,40 +463,51 @@
                 <span class="btn-meta">5.4 MB</span>
               </a>
             </span>
+            <span class="btn-shell">
+              <a class="btn btn-secondary" href="MageFimo-Windows-x64.zip" download>
+                <span>Download Windows PC App</span>
+                <span class="btn-meta">81.6 MB .zip</span>
+              </a>
+            </span>
           </div>
 
           <div class="install-steps" style="grid-column: 1 / -1;">
             <div class="step-card">
               <div class="step-num">STEP 01</div>
-              <h4>Download Signed APK</h4>
-              <p>Tap Download above to save <code>app-release.apk</code> directly to your Android device.</p>
+              <h4>Download Your App</h4>
+              <p>Grab <code>app-release.apk</code> on Android or <code>MageFimo-Windows-x64.zip</code> on your Windows 10/11 PC.</p>
             </div>
             <div class="step-card">
               <div class="step-num">STEP 02</div>
-              <h4>Allow Browser Install</h4>
-              <p>Open the downloaded file and toggle &ldquo;Allow from this source&rdquo; if Android asks once.</p>
+              <h4>Install or Extract</h4>
+              <p>On Android, allow browser APK install once. On Windows, extract the ZIP and double-click <code>MageFimo.exe</code>.</p>
             </div>
             <div class="step-card">
               <div class="step-num">STEP 03</div>
-              <h4>Grant Storage &amp; Scan Free</h4>
-              <p>Allow local folder access during onboarding, claim your free daily +5 bonus, and run Scan Now anytime.</p>
+              <h4>Sort Locally &amp; Pair Wi-Fi</h4>
+              <p>Organize files locally on either device with zero cloud uploads, or scan the PC QR code to transfer over Wi-Fi.</p>
             </div>
           </div>
 
           <div class="guide-accordion" style="grid-column: 1 / -1;">
             <button type="button" class="btn btn-ghost btn-compact" data-guide-toggle aria-expanded="false"
               aria-controls="install-guide-panel">
-              First time installing a direct APK? View 30-second guide &#9662;
+              First time installing the APK or Windows PC app? View 30-second guide &#9662;
             </button>
 
             <div class="guide-panel" id="install-guide-panel" data-guide-panel aria-hidden="true">
               <div class="guide-panel-inner">
                 <div class="sheet-header">
-                  <strong>Direct APK Install &amp; Permissions FAQ</strong>
+                  <strong>Direct Install, Windows PC &amp; Permissions FAQ</strong>
                   <button type="button" class="btn btn-ghost btn-compact sheet-close-only"
                     data-guide-close>Close</button>
                 </div>
                 <div class="guide-content">
+                  <div class="guide-qa">
+                    <h4>How do I run the Windows PC app after downloading?</h4>
+                    <p>Open <code>MageFimo-Windows-x64.zip</code>, extract <code>MageFimo.exe</code> to any folder, and
+                      launch it directly. It is a standalone 64-bit build &mdash; no extra .NET download or ads included.</p>
+                  </div>
                   <div class="guide-qa">
                     <h4>Why does Android ask to allow &ldquo;Install unknown apps&rdquo;?</h4>
                     <p>Because you are downloading directly from this official website instead of a store listing,
@@ -499,7 +515,7 @@
                       cryptographically signed for MageFimo.</p>
                   </div>
                   <div class="guide-qa">
-                    <h4>How do I turn on All Files Access after installing?</h4>
+                    <h4>How do I turn on All Files Access on Android?</h4>
                     <p>MageFimo guides you straight to the toggle on first launch so it can sort PDFs, archives, photos,
                       and screenshots between your chosen folders on-device.</p>
                   </div>
@@ -519,9 +535,10 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span class="mono">&copy; 2026 MageFimo &bull; com.magefimo.app &bull; v1.0.0 (5.4 MB)</span>
+      <span class="mono">&copy; 2026 MageFimo &bull; com.magefimo.app &bull; v1.0.0 (Android 5.4 MB &middot; Win x64 81.6 MB)</span>
       <div class="footer-links">
-        <a href="app-release.apk" download>Download APK</a>
+        <a href="app-release.apk" download>Android APK</a>
+        <a href="MageFimo-Windows-x64.zip" download>Windows PC (.zip)</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="mailto:anshulprajapati2220@gmail.com">Support</a>
       </div>
