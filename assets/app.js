@@ -342,12 +342,12 @@
 
     function describeSource(points) {
       if (points <= 5) {
-        return 'Included with your 5 free starter points on install (or 1 optional rewarded ad).';
+        return 'Included with your 5 free starter points, free daily +5 bonus, or 1 optional rewarded ad.';
       }
       var remainingAfterStarter = points - 5;
       var adsNeeded = Math.ceil(remainingAfterStarter / 5);
       if (points <= 25) {
-        return '5 starter pts + ' + adsNeeded + ' optional rewarded ad' + (adsNeeded > 1 ? 's' : '') + ' (daily limit: 5 ads = 25 pts/day).';
+        return '5 starter pts + ' + adsNeeded + ' daily bonus / optional ad' + (adsNeeded > 1 ? 's' : '') + ' (up to 5 ads/day + 1 daily free claim).';
       }
       return 'Collect points across days (up to 25 pts/day) and redeem all ' + points + ' pts at once for uninterrupted sorting.';
     }
